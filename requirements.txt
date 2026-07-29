@@ -1,1 +1,3 @@
-# ComfyUI 内置依赖（Pillow、torch、numpy），无需额外安装
+torch
+numpy
+Pillow
