@@ -1,5 +1,5 @@
 """
-ComfyUI Image PSSS v2 — 批量图片加载器
+ComfyUI Image PSSS v2.1 — 批量图片加载器（黑图修复版）
 兼容 ComfyUI v0.19.x+ / Frontend 1.42+ / Nodes 2.0
 """
 
